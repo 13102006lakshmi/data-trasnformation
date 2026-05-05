@@ -1,0 +1,19 @@
+# Original data (list of dictionaries)
+students = [
+    {"name": "Lakshmi", "marks": 85},
+    {"name": "Ravi", "marks": 72},
+    {"name": "Anu", "marks": 90}
+]
+
+# Transform: Add grade based on marks
+for student in students:
+    if student["marks"] >= 90:
+        student["grade"] = "A"
+    elif student["marks"] >= 75:
+        student["grade"] = "B"
+    else:
+        student["grade"] = "C"
+
+# Print transformed data
+for s in students:
+    print(s)
